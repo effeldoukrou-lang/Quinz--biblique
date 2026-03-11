@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Biblique</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-bible"></i>
+            <span>Quiz Biblique</span>
+        </div>
+    </nav>
+
+    <section id="page-accueil" class="page active-page">
+        <div class="container">
+            <div class="card accueil-card">
+                <h1>📖 Bienvenue sur Quiz Biblique</h1>
+                <p class="sous-titre">Connais-tu vraiment ta Bible ?</p>
+                <p class="description">Teste tes connaissances avec 10 questions inspirantes</p>
+                <button class="btn-primary" id="btn-commencer">
+                    <i class="fas fa-play"></i> Commencer
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="page-inscription" class="page">
+        <div class="container">
+            <div class="card inscription-card">
+                <h2><i class="fas fa-user-plus"></i> Inscription</h2>
+                <form id="form-inscription">
+                    <div class="form-group">
+                        <label for="nom"><i class="fas fa-user"></i> Nom :</label>
+                        <input type="text" id="nom" placeholder="Ex: Jean Dupont" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email"><i class="fas fa-envelope"></i> Email :</label>
+                        <input type="email" id="email" placeholder="jean@exemple.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password"><i class="fas fa-lock"></i> Mot de passe :</label>
+                        <input type="password" id="password" placeholder="••••••••" required>
+                    </div>
+                    <button type="submit" class="btn-primary" id="btn-inscrire">
+                        <i class="fas fa-check-circle"></i> S'inscrire
+                    </button>
+                </form>
+                <p class="message-inscription" id="message-inscription"></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="page-principale" class="page">
+        <div class="container">
+            <div class="card principale-card">
+                <h2><i class="fas fa-hand-peace"></i> Bienvenue <span id="nom-utilisateur">Invité</span> !</h2>
+                <p class="sous-titre">Prêt à tester tes connaissances bibliques ?</p>
+                <button class="btn-primary" id="btn-commencer-quiz">
+                    <i class="fas fa-question-circle"></i> Commencer le Quiz
+                </button>
+            </div>
+        </div>
+    </section>
+
+    
+    <section id="page-quiz" class="page">
+        <div class="container">
+            <div class="quiz-header">
+                <div class="user-info">
+                    <i class="fas fa-user-circle"></i> <span id="user-name-quiz"></span>
+                </div>
+                <div class="score-info">
+                    <i class="fas fa-star"></i> Score: <span id="score-actuel">0</span>/<span id="total-questions">10</span>
+                </div>
+            </div>
+            
+            <div class="card quiz-card">
+                <div class="question-container">
+                    <h3 id="question-text">Chargement de la question...</h3>
+                    <div class="options-container" id="options-container"></div>
+                </div>
+                
+                <div class="quiz-footer">
+                    <span id="question-compteur">Question 1/10</span>
+                    <button class="btn-secondary" id="btn-suivant" disabled>
+                        Question suivante <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAGE 5 : FIN DU QUIZ -->
+    <section id="page-fin" class="page">
+        <div class="container">
+            <div class="card fin-card">
+                <div class="resultat-icone">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <h2>Quiz terminé !</h2>
+                <div class="resultat-score">
+                    <span id="score-final">0</span>/<span>10</span>
+                </div>
+                <p class="message-fin" id="message-fin">Bravo ! Continue à apprendre la parole de Dieu.</p>
+                <button class="btn-primary" id="btn-rejouer">
+                    <i class="fas fa-redo-alt"></i> Rejouer
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Script JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
